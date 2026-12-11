@@ -1,0 +1,18 @@
+{
+  "epochs": 80,
+  "lr": 0.003,
+  "batch_size": 32,
+  "seed": 42,
+  "device": "cpu",
+  "out": "outputs/ctl_lstm48_e80",
+  "smoke": false,
+  "model": "lstm",
+  "hidden": 64,
+  "layers": 1,
+  "seq_len": 48,
+  "temperature": 0.8,
+  "prompt": "今天",
+  "corpus": "/home/user/Doubao/chats/38457066091663362/lab4run/corpus.txt",
+  "python": "3.12.11",
+  "torch": "2.15.0+cu132"
+}

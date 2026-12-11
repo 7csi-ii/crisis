@@ -1,0 +1,204 @@
+{
+  "l3_iris16": {
+    "params": 131,
+    "best_epoch": 100,
+    "best_val_loss": 0.3403,
+    "test_loss": 0.2988,
+    "test_acc": 0.9,
+    "train_n": 90,
+    "val_n": 30,
+    "test_n": 30,
+    "epochs": 100,
+    "train_first": 1.0397,
+    "train_last": 0.2698,
+    "val_acc_first": 0.4333,
+    "val_acc_best": 0.8667,
+    "val_acc_best_epoch": 92,
+    "val_acc_last": 0.8667,
+    "recall": [
+      1.0,
+      0.9,
+      0.8
+    ],
+    "worst_class": 2,
+    "worst_recall": 0.8,
+    "total_errors": 3,
+    "top_pairs": [
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ]
+  },
+  "l3_iris32": {
+    "params": 259,
+    "best_epoch": 100,
+    "best_val_loss": 0.2929,
+    "test_loss": 0.2627,
+    "test_acc": 0.9,
+    "train_n": 90,
+    "val_n": 30,
+    "test_n": 30,
+    "epochs": 100,
+    "train_first": 1.052,
+    "train_last": 0.22,
+    "val_acc_first": 0.5,
+    "val_acc_best": 0.8667,
+    "val_acc_best_epoch": 70,
+    "val_acc_last": 0.8667,
+    "recall": [
+      1.0,
+      0.9,
+      0.8
+    ],
+    "worst_class": 2,
+    "worst_recall": 0.8,
+    "total_errors": 3,
+    "top_pairs": [
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ]
+  },
+  "l3_mnist": {
+    "params": 9930,
+    "best_epoch": 5,
+    "best_val_loss": 0.1887,
+    "test_loss": 0.1684,
+    "test_acc": 0.9499,
+    "train_n": 5000,
+    "val_n": 5000,
+    "test_n": 10000,
+    "epochs": 5,
+    "train_first": 1.5119,
+    "train_last": 0.1844,
+    "val_acc_first": 0.7972,
+    "val_acc_best": 0.9436,
+    "val_acc_best_epoch": 5,
+    "val_acc_last": 0.9436,
+    "recall": [
+      0.9857,
+      0.9877,
+      0.9419,
+      0.9376,
+      0.9562,
+      0.9462,
+      0.953,
+      0.8969,
+      0.9425,
+      0.9485
+    ],
+    "worst_class": 7,
+    "worst_recall": 0.8969,
+    "total_errors": 501,
+    "top_pairs": [
+      [
+        55,
+        7,
+        9
+      ],
+      [
+        30,
+        7,
+        2
+      ],
+      [
+        26,
+        2,
+        8
+      ],
+      [
+        25,
+        4,
+        9
+      ],
+      [
+        22,
+        3,
+        2
+      ],
+      [
+        20,
+        3,
+        8
+      ]
+    ]
+  },
+  "l3_cifar": {
+    "params": 10218,
+    "best_epoch": 5,
+    "best_val_loss": 1.4479,
+    "test_loss": 1.4336,
+    "test_acc": 0.4792,
+    "train_n": 5000,
+    "val_n": 5000,
+    "test_n": 10000,
+    "epochs": 5,
+    "train_first": 1.9994,
+    "train_last": 1.3761,
+    "val_acc_first": 0.3674,
+    "val_acc_best": 0.4818,
+    "val_acc_best_epoch": 5,
+    "val_acc_last": 0.4818,
+    "recall": [
+      0.408,
+      0.49,
+      0.402,
+      0.295,
+      0.416,
+      0.552,
+      0.564,
+      0.437,
+      0.579,
+      0.649
+    ],
+    "worst_class": 3,
+    "worst_recall": 0.295,
+    "total_errors": 5208,
+    "top_pairs": [
+      [
+        311,
+        1,
+        9
+      ],
+      [
+        308,
+        3,
+        5
+      ],
+      [
+        182,
+        4,
+        2
+      ],
+      [
+        174,
+        0,
+        8
+      ],
+      [
+        163,
+        0,
+        2
+      ],
+      [
+        153,
+        7,
+        5
+      ]
+    ]
+  }
+}
