@@ -9,7 +9,7 @@
 | --- | --- |
 | 姓名 | 韩颜隆 |
 | 学号 | 0241120327 |
-| 仓库内容 | 四个实验的完整代码、实验报告、运行结果 |
+| 仓库内容 | 四个实验的完整代码、实验报告、运行结果，以及最终交互演示 Demo |
 
 本仓库收录《深度学习》课程四次实验的全部材料：可复现的实验代码、逐次实验的报告 PDF，以及每次实验运行产生的完整输出（训练曲线、混淆矩阵、指标文件）。
 
@@ -20,29 +20,33 @@
 ```
 .
 ├── README.md
+├── .gitignore
 ├── reports/                       # 四次实验的报告 PDF
 │   ├── 实验01_PyTorch基础与梯度下降.pdf
 │   ├── 实验02_线性回归与逻辑回归.pdf
 │   ├── 实验03_全连接与卷积网络分类.pdf
 │   └── 实验04_RNN与LSTM文本生成.pdf
-└── labs/                          # 四次实验的完整代码
-    ├── lab1/                      # 张量基础与梯度下降比较
-    │   ├── lab1.py
-    │   ├── lab_utils.py
-    │   └── results/               # 各学习率的曲线、指标、张量校验
-    ├── lab2/                      # 多元线性回归与逻辑回归
-    │   ├── lab2.py
-    │   ├── lab_utils.py
-    │   └── results/
-    ├── lab3/                      # 全连接网络与卷积网络分类
-    │   ├── lab3.py
-    │   ├── lab_utils.py
-    │   └── results/
-    └── lab4/                      # RNN 与 LSTM 字符级文本生成
-        ├── lab4.py
-        ├── lab_utils.py
-        ├── corpus.txt
-        └── results/
+├── lab1/                          # 实验一：张量基础与梯度下降比较
+│   ├── lab1.py
+│   ├── lab_utils.py
+│   └── results/                   # 各学习率的曲线、指标、张量校验
+├── lab2/                          # 实验二：多元线性回归与逻辑回归
+│   ├── lab2.py
+│   ├── lab_utils.py
+│   └── results/
+├── lab3/                          # 实验三：全连接网络与卷积网络分类
+│   ├── lab3.py
+│   ├── lab_utils.py
+│   └── results/
+├── lab4/                          # 实验四：RNN 与 LSTM 字符级文本生成
+│   ├── lab4.py
+│   ├── lab_utils.py
+│   ├── corpus.txt
+│   └── results/
+└── demo/                          # 最终交互演示 Demo
+    ├── index.html                 # 双击即可运行（零依赖单文件）
+    ├── README.md
+    └── screenshots/
 ```
 
 ---
@@ -125,9 +129,31 @@ python lab4.py --model lstm --seq-len 48
 
 ---
 
+## 交互演示 Demo
+
+最终作品是一个**单文件、零依赖**的像素风飞行巡逻演示《黄昏巡逻 · 琥珀湖区》，
+浏览器双击即可运行，不需要安装环境。
+
+- **运行**：打开 [`demo/index.html`](demo/index.html)
+- **说明**：[`demo/README.md`](demo/README.md)（操作方式、功能、技术实现）
+
+![俯视地形](demo/screenshots/01_%E4%BF%AF%E8%A7%86%E5%9C%B0%E5%BD%A2.png)
+
+| 项目 | 说明 |
+| --- | --- |
+| 形态 | 单个 HTML（221 KB），内嵌 CSS / JS / 字体 / 资源 |
+| 渲染 | Canvas + requestAnimationFrame，像素风 |
+| 操作 | `A`/`D` 滚转、`W`/`S` 升降、`Shift` 加力、`Space` 发射、`C` 切换视角 |
+| 特性 | 双视角切换、程序化湖区地形、导弹锁定追踪、机库换机、天气环境、移动端触控 |
+
+> 该 Demo 是浏览器端图形与交互实现，用于展示最终作品的可运行效果；
+> 深度学习模型与实验数据见 `lab1`～`lab4` 与 `reports/`。
+
+---
+
 ## 实验报告
 
-四次实验的报告位于 [`reports/`](reports/) 目录，与 `labs/labN/` 一一对应：
+四次实验的报告位于 [`reports/`](reports/) 目录，与根目录下的 `lab1`～`lab4` 一一对应：
 
 - [实验一：PyTorch 基础与梯度下降比较](reports/实验01_PyTorch基础与梯度下降.pdf)
 - [实验二：多元线性回归与逻辑回归](reports/实验02_线性回归与逻辑回归.pdf)
